@@ -1,0 +1,16 @@
+{
+  "name": "1brc",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.ts",
+  "scripts": {},
+  "type": "module",
+  "packageManager": "pnpm@10.17.1",
+  "prettier": {
+    "singleQuote": true,
+    "printWidth": 120
+  },
+  "dependencies": {
+    "@types/node": "^24.5.2"
+  }
+}
